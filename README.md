@@ -1,9 +1,12 @@
 # Diameter by Caliber — Tokenization Platform Prototype
 
 A responsive, navigable frontend prototype for a Caliber real estate
-tokenization platform. The prototype uses illustrative data and is intended for
-internal product review, not as a representation of live accounts or
-investment results.
+tokenization platform. It uses illustrative data and does not represent live
+accounts or investment results.
+
+**[Open the prototype](https://caliber-tokenization-platform.vercel.app)**
+
+![The investor dashboard](docs/images/dashboard.png)
 
 ## What's included
 
